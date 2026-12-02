@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>करियर क्लैरिटी प्रश्नावली | Super Learner Academy</title>
+<meta name="description" content="12वीं के बाद कौन-सा ग्रेजुएशन कोर्स चुनें? 20 आसान सवालों के जवाब दें और अपनी रिपोर्ट डाउनलोड करें।">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat+Alternates:wght@800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="dot"></span>Super Learner Academy</div>
+</header>
+
+<main>
+  <!-- 1. Start -->
+  <section id="start" class="card">
+    <p class="kicker">ग्रेजुएशन से पहले</p>
+    <h1>करियर क्लैरिटी प्रश्नावली</h1>
+    <p class="lead">आपकी ताक़त, रुचि, परिवार और पैसे की स्थिति जाने बिना कोई सही सलाह नहीं दे सकता। इसलिए पहले ये <b>20 आसान सवाल</b> करें।</p>
+    <ul class="points">
+      <li>कोई सवाल सही या ग़लत नहीं है। जो सच है, वही चुनें।</li>
+      <li>लगभग 5–7 मिनट लगेंगे।</li>
+      <li>आख़िर में आपकी रिपोर्ट (स्कोर + सलाह) बनेगी, जिसे आप डाउनलोड कर सकते हैं।</li>
+    </ul>
+    <label class="field" for="name">आपका नाम (रिपोर्ट पर छपेगा)</label>
+    <input id="name" type="text" maxlength="40" placeholder="जैसे: राहुल कुमार" autocomplete="name">
+    <button id="startBtn" class="btn primary">शुरू करें →</button>
+    <p class="small">आपके जवाब सिर्फ़ आपके फ़ोन/कंप्यूटर पर रहते हैं। कहीं भेजे नहीं जाते।</p>
+  </section>
+
+  <!-- 2. Quiz -->
+  <section id="quiz" class="card" hidden>
+    <div class="progress"><div id="bar"></div></div>
+    <div class="meta"><span id="secName"></span><span id="count"></span></div>
+    <h2 id="qText"></h2>
+    <p id="qHint" class="hint"></p>
+    <div id="opts" class="opts" role="radiogroup"></div>
+    <div class="nav">
+      <button id="backBtn" class="btn ghost">← पीछे</button>
+      <button id="nextBtn" class="btn primary" disabled>आगे →</button>
+    </div>
+  </section>
+
+  <!-- 3. Result -->
+  <section id="result" hidden>
+    <div class="card head">
+      <p class="kicker">आपकी रिपोर्ट</p>
+      <h1 id="rTitle"></h1>
+      <p id="rDate" class="small"></p>
+      <div id="topBox" class="top-box"></div>
+    </div>
+
+    <div class="card">
+      <h2>आपकी रुचि की दिशाएँ (स्कोर)</h2>
+      <div id="bars" class="bars"></div>
+      <p id="styleLine" class="style-line"></p>
+    </div>
+
+    <div class="card">
+      <h2>आपके लिए कोर्स</h2>
+      <div id="courses"></div>
+      <p class="small">⚠️ वाले कोर्स भी संभव हैं, पर उनके लिए ज़्यादा पैसा या ज़्यादा साल चाहिए। फ़ीस और नियम कॉलेज से ज़रूर पूछें।</p>
+    </div>
+
+    <div class="card two">
+      <div>
+        <h2>आपकी ताक़त</h2>
+        <ul id="strengths" class="list good"></ul>
+      </div>
+      <div>
+        <h2>जिस पर काम करें</h2>
+        <ul id="improve" class="list work"></ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>सलाह</h2>
+      <ol id="tips" class="tips"></ol>
+      <p class="note">यह रिपोर्ट एक शुरुआती दिशा है, अंतिम फ़ैसला नहीं। इसे अपने परिवार और किसी भरोसेमंद शिक्षक के साथ बैठकर पढ़ें, फिर तय करें।</p>
+    </div>
+
+    <div class="actions">
+      <button id="pngBtn" class="btn primary">📥 रिपोर्ट डाउनलोड करें (फ़ोटो)</button>
+      <button id="printBtn" class="btn ghost">🖨️ प्रिंट / PDF</button>
+      <button id="againBtn" class="btn ghost">↺ फिर से करें</button>
+    </div>
+    <img id="cardPreview" alt="" hidden>
+  </section>
+</main>
+
+<footer class="foot">Super Learner Academy · superlearneracademy.in</footer>
+<script src="app.js"></script>
+</body>
+</html>
